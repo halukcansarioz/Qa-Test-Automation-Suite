@@ -57,7 +57,7 @@ An automated end-to-end (E2E) and HTTP health verification suite built with `pyt
 ### 1. Local Setup
 
 ```bash
-git clone git@github.com:halukcansarioz/qa-test-automation-suite.git
+git clone https://github.com/halukcansarioz/Qa-Test-Automation-Suite.git
 cd qa-test-automation-suite
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
@@ -69,6 +69,12 @@ playwright install chromium
 
 ```bash
 pytest -v --html=reports/report.html --self-contained-html
+
+# Run only smoke tests
+pytest -m smoke
+
+# Override the target base URL
+BASE_URL=https://example.com pytest
 ```
 
 ### 3. Running with Docker
@@ -90,9 +96,11 @@ qa-test-automation-suite/
 │   └── workflows/
 │       └── ci.yml          # GitHub Actions CI & report artifact upload
 ├── tests/                  # HTTP health & Playwright UI smoke tests
+├── .gitignore              # Git ignore rules
 ├── Dockerfile              # Playwright Python container image
 ├── LICENSE                 # MIT License
 ├── README.md               # Project documentation
+├── pytest.ini              # Pytest configuration
 └── requirements.txt        # Python & Playwright dependencies
 ```
 
