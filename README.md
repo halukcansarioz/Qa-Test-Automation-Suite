@@ -109,3 +109,15 @@ qa-test-automation-suite/
 # 📜 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+
+---
+
+## Author & Contact
+
+- **Haluk Can Sarıöz** — System & Test Engineer @ TÜBİTAK BİLGEM
+- **Portfolio:** [halukcansarioz.github.io](https://halukcansarioz.github.io/)
+- **LinkedIn:** [halukcan-sarıöz](https://www.linkedin.com/in/halukcan-sar%C4%B1%C3%B6z/)
+- **GitHub:** [@halukcansarioz](https://github.com/halukcansarioz)
+- **X:** [@OzHalukcan](https://x.com/OzHalukcan)
+- **Email:** [halukcansarioz19@gmail.com](mailto:halukcansarioz19@gmail.com)
